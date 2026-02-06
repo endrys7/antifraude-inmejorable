@@ -1,0 +1,181 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+.caja-login{
+    width:300px;
+    margin:120px auto;
+    padding:20px;
+    background:white;
+    border-radius:8px;
+    text-align:center;
+}
+
+input, button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+}
+
+.barra-superior{
+    background:#222;
+    color:white;
+    padding:10px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.barra-superior a{
+    color:white;
+    text-decoration:none;
+}
+
+.contenedor{
+    padding:20px;
+}
+
+.bloque{
+    background:white;
+    padding:15px;
+    margin-bottom:20px;
+    border-radius:6px;
+}
+
+.tarjeta{
+    border:1px solid #ccc;
+    padding:10px;
+    margin-top:10px;
+    border-radius:6px;
+}
+
+.boton{
+    display:inline-block;
+    margin-top:10px;
+    padding:6px 10px;
+    background:#444;
+    color:white;
+    text-decoration:none;
+    border-radius:4px;
+    font-size:14px;
+}
+
+select, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+}
+textarea{
+    min-height:70px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px,1fr));
+    gap:15px;
+}
+
+.cuenta{
+    background:#fafafa;
+}
+
+.cuenta .creado{
+    font-size:12px;
+    color:#666;
+    margin-top:8px;
+}
+
+.advertencia{
+    background:#fff3cd;
+    border:1px solid #ffeeba;
+    color:#856404;
+}
+.advertencia p{
+    margin:5px 0;
+}
+
+.acciones{
+    margin-top:10px;
+    display:flex;
+    gap:8px;
+}
+
+.boton-rojo{
+    background:#c0392b;
+}
+
+input:focus, select:focus, textarea:focus{
+    outline:none;
+    border:2px solid #555;
+}
+
+h3{
+    margin-bottom:10px;
+}
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-contenido{
+    background:white;
+    padding:20px;
+    width:400px;
+    max-height:80vh;
+    overflow:auto;
+    border-radius:6px;
+}
+
+/* ===============================
+   FORMULARIOS MÁS ESTILIZADOS
+================================ */
+
+/* Contenedor de formularios */
+.bloque form{
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Inputs, selects y textarea */
+.bloque input,
+.bloque select,
+.bloque textarea{
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Textarea un poco más alta */
+.bloque textarea{
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Botones */
+.bloque button,
+.boton{
+    padding: 10px 16px;
+    font-size: 14px;
+}
+
+/* Acciones dentro de tarjetas */
+.acciones{
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+

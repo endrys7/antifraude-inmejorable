@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "nombre": "Super Admin",
+        "usuario": "admin",
+        "clave": "$2y$10$OGasxwZ2IWradYT.NydU..umhGe89dIq.oRrS0V8d04cQGwbAkXsS",
+        "rol": "superadmin",
+        "estado": "activo"
+    },
+    {
+        "id": 1770407767,
+        "nombre": "Pedro Ramon",
+        "usuario": "pedro",
+        "clave": "$2y$10$3u9IFQc\/GiKmlgUWw9.op.sJ0ZXGutLutaNqfQYgyj3Km.sU8PKMu",
+        "rol": "admin",
+        "estado": "activo"
+    }
+]
